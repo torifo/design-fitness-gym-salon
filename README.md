@@ -17,9 +17,9 @@
 | **Aesthetic** | Near-black × Antique gold × Ivory |
 | **Concept** | Gym × Hotel lounge × Members' bar |
 | **Target Persona** | 30s 前後の外資金融・経営者・クリエイティブ |
-| **Color** | `#0b0b0d` near-black + `#c8a96a` antique gold + `#ece7dd` ivory |
+| **Color** | `#0b0b0d` near-black + `#c8a96a` antique gold + `#ece7dd` ivory。本文と補足の文字は `#a39c8e`、`#6a5a3a` と `#2a2a30` は線だけ |
 | **Display Font** | Cormorant Garamond |
-| **JP Display** | Noto Serif JP (500+) |
+| **JP Display** | Noto Serif JP (500) |
 | **Body Font** | Inter |
 | **Mono Font** | JetBrains Mono (時刻・番号) |
 
@@ -29,11 +29,14 @@
 - 顔写真はゼロ。メンバー像は SVG シルエット + 抽象タグだけで提示し、婚活サイト化を構造的に拒否
 - "By introduction only." を footer に小さく添え、品位のある敷居を可視化（小さく日本語「※紹介制」を併記）
 - Hover 演出はゴールド hairline が左から伸びるパターンで統一（クラブのスポットライト由来）
-- 時刻・番号は `JetBrains Mono` + `tabular-nums`、ブランド名・価格表記には `white-space: nowrap`
+- 催しの行には 17:00〜02:00 の波形。流す位置に合わせて、始まる時刻まで 1 本ずつ灯る
+- 狭い画面のメニューは、照明が落ちた中に行き先の文字だけが順に灯る
+- 写真は夜のバーの灯り・グラス・カウンター・後ろ姿だけ。中身を目で見てから使い、店の文字と人の顔は切り出しで外す
+- 時刻・番号は `JetBrains Mono` + `tabular-nums`、ブランド名には `white-space: nowrap`
 
 ## Sections
 
-- `hero` — 暗いラウンジ写真 + "Where the city slows down."
+- `hero` — 夜のバーの灯りの写真 + "Where the city slows down."
 - `evenings` — 週ごとの夜のイベント（Jazz / Champagne / Mixer / Slow Sunday）
 - `floor` — メンバー像、顔なし SVG シルエット + 職種・時間帯・嗜好タグ
 - `lounge` — THE LOUNGE / THE BAR 紹介（トレーニングと同格）
